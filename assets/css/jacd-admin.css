@@ -1,0 +1,269 @@
+/* JACD Admin Styles (scoped strictly to WooCommerce -> AI Catalog) */
+
+.jacd-wrap {
+	max-width: 1220px;
+}
+
+.jacd-header {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px;
+	margin: 12px 0 16px;
+}
+
+.jacd-header h1 {
+	margin: 0 0 6px;
+	padding: 0;
+}
+
+.jacd-subtitle {
+	margin: 0;
+	color: #50575e;
+	max-width: 780px;
+}
+
+.jacd-version-pill {
+	display: inline-block;
+	padding: 4px 10px;
+	border-radius: 999px;
+	background: #f0f6fc;
+	border: 1px solid #c3d9ef;
+	color: #1d4ed8;
+	font-weight: 600;
+	font-size: 12px;
+	white-space: nowrap;
+}
+
+.jacd-tabs {
+	margin-bottom: 18px;
+}
+
+.jacd-status-card,
+.jacd-card {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 18px 20px;
+	margin-bottom: 18px;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
+}
+
+.jacd-status-card {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+}
+
+.jacd-status-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+	gap: 14px;
+	flex: 1 1 680px;
+}
+
+.jacd-status-item {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	padding-right: 12px;
+	border-right: 1px solid #f0f0f1;
+}
+
+.jacd-status-item:last-child {
+	border-right: none;
+}
+
+.jacd-status-label {
+	font-size: 12px;
+	font-weight: 600;
+	color: #50575e;
+	text-transform: uppercase;
+	letter-spacing: 0.02em;
+}
+
+.jacd-badge {
+	display: inline-block;
+	width: fit-content;
+	padding: 2px 9px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.jacd-badge-ok {
+	background: #e7f6ec;
+	color: #146c2e;
+}
+
+.jacd-badge-info {
+	background: #eef4ff;
+	color: #1d4ed8;
+}
+
+.jacd-badge-muted {
+	background: #f0f0f1;
+	color: #50575e;
+}
+
+.jacd-inline-link {
+	font-size: 12px;
+	text-decoration: none;
+}
+
+.jacd-inline-link:hover {
+	text-decoration: underline;
+}
+
+.jacd-meta-hint {
+	font-size: 12px;
+	color: #646970;
+}
+
+.jacd-layout-two-col {
+	display: grid;
+	grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+	gap: 18px;
+	align-items: start;
+}
+
+.jacd-card h2 {
+	margin-top: 0;
+	font-size: 16px;
+}
+
+.jacd-card-header-row {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 12px;
+	margin-bottom: 12px;
+}
+
+.jacd-checkbox-row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 8px;
+}
+
+.jacd-category-box {
+	max-height: 170px;
+	overflow-y: auto;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 10px 12px;
+	background: #fafafa;
+	max-width: 420px;
+}
+
+.jacd-preview-textarea {
+	width: 100%;
+	font-family: Consolas, Monaco, monospace;
+	font-size: 12px;
+	line-height: 1.5;
+	background: #f8fafc;
+	color: #1e293b;
+	border: 1px solid #cbd5e1;
+	border-radius: 4px;
+	padding: 12px;
+	margin-top: 8px;
+	resize: vertical;
+}
+
+.jacd-kpi-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+	gap: 14px;
+	margin: 16px 0;
+}
+
+.jacd-kpi-box {
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 14px 16px;
+	background: #f9fafb;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.jacd-kpi-label {
+	font-size: 12px;
+	color: #50575e;
+	font-weight: 600;
+}
+
+.jacd-kpi-value {
+	font-size: 26px;
+	line-height: 1.1;
+	color: #1d2327;
+}
+
+.jacd-last-seen {
+	margin: 0 0 18px;
+	color: #50575e;
+}
+
+.jacd-table {
+	margin-bottom: 20px;
+}
+
+.jacd-bar-track {
+	width: 100%;
+	max-width: 240px;
+	height: 10px;
+	background: #f0f0f1;
+	border-radius: 999px;
+	overflow: hidden;
+}
+
+.jacd-bar-fill {
+	height: 100%;
+	background: #2271b1;
+	border-radius: 999px;
+}
+
+.jacd-pricing-row {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+	gap: 14px;
+	margin: 16px 0 20px;
+}
+
+.jacd-plan-card {
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+	padding: 16px;
+	background: #fafafa;
+}
+
+.jacd-plan-featured {
+	border-color: #2271b1;
+	background: #f0f6fc;
+}
+
+.jacd-plan-tier {
+	display: block;
+	font-size: 13px;
+	font-weight: 600;
+	color: #1d2327;
+	margin-bottom: 6px;
+}
+
+.jacd-plan-price {
+	display: block;
+	font-size: 26px;
+	line-height: 1.2;
+	color: #1d2327;
+	margin-bottom: 6px;
+}
+
+.jacd-plan-price span {
+	font-size: 13px;
+	font-weight: 400;
+	color: #50575e;
+}
+
